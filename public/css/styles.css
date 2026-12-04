@@ -206,7 +206,7 @@ img {
 }
 
 .site-header--home .container {
-  flex-wrap: nowrap;
+  flex-wrap: wrap;
 }
 
 .site-header--home nav {
@@ -300,8 +300,10 @@ img {
 }
 
 .hero-media {
-  width: 600px;
-  flex-shrink: 0;
+  width: 100%;
+  align-self: flex-start;
+  max-width: 600px;
+  flex-shrink: 1;
 }
 
 .hero-image {
