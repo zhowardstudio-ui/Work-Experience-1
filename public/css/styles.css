@@ -909,6 +909,56 @@ img {
   }
 }
 
+@media (min-width: 769px) and (max-width: 930px) {
+  .site-header .container {
+    position: relative;
+  }
+
+  .site-header--home .menu-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--white);
+  }
+
+  .site-header--home nav.site-nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 24px;
+    right: 24px;
+    z-index: 20;
+    padding: 12px 24px;
+    background: var(--ink);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+  }
+
+  .site-header--home nav.site-nav.is-open {
+    display: block;
+  }
+
+  .site-header--home .site-nav .nav-links {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+  }
+
+  .site-header--home .site-nav .nav-links a {
+    display: block;
+    padding: 12px 0;
+    color: var(--white);
+    white-space: normal;
+  }
+
+  .site-header--home .site-nav .nav-links .btn {
+    width: fit-content;
+    max-width: 100%;
+    margin-left: 0;
+    text-align: center;
+  }
+}
+
 @media (max-width: 480px) {
   h1 {
     font-size: 34px;
