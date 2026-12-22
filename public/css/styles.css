@@ -19,16 +19,6 @@
   box-sizing: border-box;
 }
 
-html {
-  scroll-behavior: smooth;
-}
-
-@media (prefers-reduced-motion: reduce) {
-  html {
-    scroll-behavior: auto;
-  }
-}
-
 body {
   margin: 0;
   font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
@@ -150,7 +140,8 @@ img {
   align-items: center;
   justify-content: space-between;
   gap: 12px 32px;
-  min-height: 82px;
+  padding-top: 18px;
+  padding-bottom: 18px;
 }
 
 .logo {
@@ -193,7 +184,7 @@ img {
 
 .site-header--home {
   background: var(--ink);
-  border-bottom-color: rgba(255, 255, 255, 0.12);
+  border-bottom: 0;
 }
 
 .site-header--home .logo,
@@ -280,8 +271,9 @@ img {
 
 .hero-inner {
   display: flex;
-  align-items: center;
-  gap: 56px;
+  flex-direction: column-reverse;
+  align-items: stretch;
+  gap: 32px;
 }
 
 .hero-text {
@@ -807,9 +799,18 @@ img {
   align-items: stretch;
   gap:32px;
 }
+
 .hero-media {
   width: 100%;
 }
+
+.hero-image {
+    flex-direction: column-reverse;
+    align-items: stretch;
+    gap: 32px;
+}
+
+
 
 
 .site-header .container {
@@ -909,7 +910,52 @@ img {
   .footer-grid {
     grid-template-columns: 1fr 1fr;
   }
+
 }
+@media (min-width:769px) and (max-width: 930px) {
+  .site-header .container {
+    position: relative;
+  }
+  .site-header--home .menu-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--white);
+  }
+  .site-header--home nav.site-nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 24px;
+    right: 24px;
+    z-index: 20;
+    padding: 12px 24px;
+    background: var(--ink);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+  }
+  .site-header--home nav.site-nav.is-open {
+    display: block;
+  }
+  .site-header--home .site-nav .nav-links {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+  }
+  .site-header--home .site-nav .nav-links a {
+    display: block;
+    padding: 12px 0;
+    color: var(--white);
+    white-space: normal;
+  }
+  .site-header--home .site-nav .nav-links .btn {
+    width: fit-content;
+    max-width: 100%;
+    margin-left: 0;
+    text-align: center;
+  }
+}
+
 
 @media (max-width: 480px) {
   h1 {
@@ -937,8 +983,18 @@ img {
 .hero-media{
   width: 100%
 }
+
+
+.site-header--home .nav-links .site-nav .site header {
+display: flex;
+flex-direction: column;
+align-items: stretch;
+gap: 0;
+}
+
 }
 
     }
   }
+
 
