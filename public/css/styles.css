@@ -785,11 +785,13 @@ img {
 }
 @media (min-width: 1280px) and (max-width: 1440px) {
   .hero-text {
-    flex: 0 0 496px;
+    flex: 1 1 496px;
   }
 
   .hero-media { 
-    flex:0 0 600px;}
+    flex:0 1 600px;
+  width:auto;
+ }
 }
 
 @media (min-width: 931px) {
