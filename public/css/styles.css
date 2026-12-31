@@ -2,7 +2,7 @@
 
 @font-face {
   font-family: 'Inter';
-  src: url('../fonts/inter-regular.ttf') format('truetype');
+  src: url('../fonts/inter-regular.woff2') format('woff2');
   font-style: normal;
   font-weight: 400;
   font-display: swap;
@@ -10,7 +10,7 @@
 
 @font-face {
   font-family: 'Inter';
-  src: url('../fonts/inter-bold.ttf') format('truetype');
+  src: url('../fonts/inter-bold.woff2') format('woff2');
   font-style: normal;
   font-weight: 700;
   font-display: swap;
@@ -906,14 +906,16 @@ img {
   }
 
 .site-header--home .site-nav .nav-links .btn {
-  display: block;
-  width: 20%;
-  max-width: 100%;
+  display: inline-flex;
+  width: 144px;
+  height: 40px;
   box-sizing: border-box;
+  align-items: center;
+  justify-content: center;
   margin-left: 0;
-  padding: 10px 16px;
+  padding: 0 16px;
   text-align: center;
-  white-space: normal;
+  white-space: nowrap;
 }
 
   .section {
@@ -933,13 +935,7 @@ img {
   .card-grid {
     grid-template-columns: repeat(2, 1fr);
   }
-.playbook-grid {
-  flex-direction: column;
-  align-items: center;
-  display: flex;
-  position: relative;
-  justify-content:space-between ;
-}
+
   .contact-layout {
     grid-template-columns: 1fr;
     gap: 40px;
@@ -986,10 +982,16 @@ img {
     white-space: normal;
   }
   .site-header--home .site-nav .nav-links .btn {
-    width: fit-content;
-    max-width: 100%;
+    display: inline-flex;
+    width: 144px;
+    height: 40px;
+    box-sizing: border-box;
+    align-items: center;
+    justify-content: center;
     margin-left: 0;
+    padding: 0 16px;
     text-align: center;
+    white-space: nowrap;
   }
 }
 
